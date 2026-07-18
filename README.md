@@ -21,4 +21,6 @@ I build production systems end to end — mobile apps, web dashboards, and the b
 
 ## 📫 Contact
 
+🌐 **Portfolio: [kakashick440.github.io](https://kakashick440.github.io)**
+
 📧 [ahm452322@gmail.com](mailto:ahm452322@gmail.com)
