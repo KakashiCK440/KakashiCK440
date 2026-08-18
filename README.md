@@ -9,6 +9,7 @@ I build production systems end to end — mobile apps, web dashboards, and the b
 | Project | Stack | Status |
 |---|---|---|
 | **Matlob Operations Dashboard & Staff Portal** — full operations platform for a cleaning-services company: orders, scheduling, driver routing, payments & financial reporting, plus a 7-language staff portal secured with bcrypt + PostgreSQL `SECURITY DEFINER` RPCs | JavaScript · Vite · Supabase (PostgreSQL) | 🟢 In production, daily real-world use *(private repo — happy to walk through it)* |
+| **[Al-Taqwa Training Institute Website](https://altaqwa-institute.com)** — Arabic-first RTL site for a licensed training institute: 8 course pages generated from one Python data source, bilingual validated enquiry form, schema.org structured data, self-hosted assets, strict CSP | HTML · CSS · Vanilla JS · Python · Cloudflare Workers | 🟢 Live — client project, 100/100 Lighthouse a11y · best practices · SEO |
 | **Multi-Tenant Discord Guild Management Bot & Web Dashboard** — war scheduling with automated polls & timezone-aware reminders, player profiles, Discord OAuth2 dashboard, rate limiting, subscription billing | Python · discord.py · aiohttp · PostgreSQL | 🟢 Live *(private repo — happy to walk through it)* |
 | **[Real-Time Multi-Object Detection & Tracking](https://github.com/KakashiCK440/Graduation-project)** — YOLO + DeepSORT inference backend (FastAPI, Docker) with a Flutter client | Python · YOLO · DeepSORT · FastAPI · Flutter | Graduation project |
 
