@@ -6,7 +6,7 @@ I build production systems end to end — web apps, mobile apps and the backends
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kakashick440.github.io-d4ff3f?style=for-the-badge&labelColor=0a0a0b)](https://kakashick440.github.io)
 [![Download CV](https://img.shields.io/badge/Download-CV%20(PDF)-d4ff3f?style=for-the-badge&labelColor=0a0a0b)](https://kakashick440.github.io/assets/Ahmed_Mohamed_Hashim_CV.pdf)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0a0a0b)](https://wa.me/96871226102)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0a0a0b)](https://api.whatsapp.com/send?phone=96871226102)
 [![Email](https://img.shields.io/badge/Email-ahm452322%40gmail.com-d4ff3f?style=for-the-badge&labelColor=0a0a0b)](mailto:ahm452322@gmail.com)
 
 ## 🚀 What I've built
@@ -35,5 +35,5 @@ Screenshots of every project are on the **[portfolio](https://kakashick440.githu
 
 - 🌐 Portfolio: **[kakashick440.github.io](https://kakashick440.github.io)**
 - 📄 CV: **[Download PDF](https://kakashick440.github.io/assets/Ahmed_Mohamed_Hashim_CV.pdf)**
-- 💬 WhatsApp: **[+968 7122 6102](https://wa.me/96871226102)**
+- 💬 WhatsApp: **[+968 7122 6102](https://api.whatsapp.com/send?phone=96871226102)**
 - 📧 Email: [ahm452322@gmail.com](mailto:ahm452322@gmail.com)
