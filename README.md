@@ -1,6 +1,6 @@
 # Ahmed Mohamed Hashim 👋
 
-**Software Engineer** — full-stack & Flutter development · Salalah, Oman
+**Software Engineer | Full-Stack Developer** · Salalah, Oman
 
 I build production systems end to end — web apps, mobile apps and the backends behind them — and I ship them to real users. Arabic-first (RTL) with English, security in the database, tested before it ships. B.Sc. Computer Science (MTI, 2025).
 
